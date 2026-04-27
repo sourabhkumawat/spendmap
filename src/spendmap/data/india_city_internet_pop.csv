@@ -1,0 +1,110 @@
+city,state,internet_users_lakhs,urban_internet_share_pct
+Mumbai,Maharashtra,149.2,8.12
+Delhi,Delhi,142.8,7.77
+Bengaluru,Karnataka,89.4,4.87
+Hyderabad,Telangana,72.1,3.93
+Ahmedabad,Gujarat,58.3,3.17
+Chennai,Tamil Nadu,55.6,3.03
+Kolkata,West Bengal,54.2,2.95
+Pune,Maharashtra,48.7,2.65
+Surat,Gujarat,38.9,2.12
+Jaipur,Rajasthan,35.4,1.93
+Lucknow,Uttar Pradesh,32.1,1.75
+Chandigarh,Chandigarh,21.4,1.17
+Nagpur,Maharashtra,24.6,1.34
+Indore,Madhya Pradesh,23.8,1.30
+Thane,Maharashtra,22.9,1.25
+Bhopal,Madhya Pradesh,21.7,1.18
+Visakhapatnam,Andhra Pradesh,20.3,1.11
+Patna,Bihar,18.9,1.03
+Vadodara,Gujarat,18.4,1.00
+Ghaziabad,Uttar Pradesh,17.8,0.97
+Ludhiana,Punjab,16.9,0.92
+Agra,Uttar Pradesh,15.8,0.86
+Nashik,Maharashtra,15.2,0.83
+Faridabad,Haryana,14.7,0.80
+Meerut,Uttar Pradesh,14.3,0.78
+Rajkot,Gujarat,13.9,0.76
+Varanasi,Uttar Pradesh,13.1,0.71
+Srinagar,Jammu and Kashmir,12.8,0.70
+Aurangabad,Maharashtra,12.4,0.68
+Amritsar,Punjab,12.1,0.66
+Navi Mumbai,Maharashtra,19.6,1.07
+Allahabad,Uttar Pradesh,11.8,0.64
+Ranchi,Jharkhand,11.2,0.61
+Howrah,West Bengal,10.9,0.59
+Coimbatore,Tamil Nadu,14.6,0.80
+Jabalpur,Madhya Pradesh,10.3,0.56
+Gwalior,Madhya Pradesh,9.8,0.53
+Vijayawada,Andhra Pradesh,12.7,0.69
+Jodhpur,Rajasthan,11.4,0.62
+Madurai,Tamil Nadu,10.1,0.55
+Raipur,Chhattisgarh,9.6,0.52
+Kota,Rajasthan,9.2,0.50
+Guwahati,Assam,10.4,0.57
+Solapur,Maharashtra,8.9,0.49
+Hubli-Dharwad,Karnataka,9.1,0.50
+Mysuru,Karnataka,11.8,0.64
+Gurgaon,Haryana,18.3,1.00
+Noida,Uttar Pradesh,16.7,0.91
+Kochi,Kerala,17.2,0.94
+Thiruvananthapuram,Kerala,13.6,0.74
+Dehradun,Uttarakhand,9.4,0.51
+Jammu,Jammu and Kashmir,8.7,0.47
+Mangaluru,Karnataka,8.3,0.45
+Tiruppur,Tamil Nadu,7.9,0.43
+Vellore,Tamil Nadu,7.1,0.39
+Salem,Tamil Nadu,8.6,0.47
+Tiruchirappalli,Tamil Nadu,9.3,0.51
+Bhubaneswar,Odisha,11.9,0.65
+Warangal,Telangana,8.4,0.46
+Guntur,Andhra Pradesh,8.1,0.44
+Nellore,Andhra Pradesh,7.6,0.41
+Kakinada,Andhra Pradesh,6.8,0.37
+Rajahmundry,Andhra Pradesh,7.2,0.39
+Tirupati,Andhra Pradesh,8.8,0.48
+Erode,Tamil Nadu,6.4,0.35
+Siliguri,West Bengal,7.8,0.43
+Durgapur,West Bengal,6.9,0.38
+Asansol,West Bengal,7.1,0.39
+Jamshedpur,Jharkhand,8.2,0.45
+Amravati,Maharashtra,6.7,0.37
+Kolhapur,Maharashtra,7.4,0.40
+Dhanbad,Jharkhand,6.3,0.34
+Bhilai Nagar,Chhattisgarh,5.9,0.32
+Bhavnagar,Gujarat,6.1,0.33
+Jamnagar,Gujarat,5.7,0.31
+Rajkot Rural,Gujarat,4.8,0.26
+Udaipur,Rajasthan,6.6,0.36
+Ajmer,Rajasthan,5.8,0.32
+Bikaner,Rajasthan,5.4,0.29
+Patiala,Punjab,6.2,0.34
+Jalandhar,Punjab,7.3,0.40
+Bathinda,Punjab,4.6,0.25
+Rohtak,Haryana,5.1,0.28
+Hisar,Haryana,4.9,0.27
+Panipat,Haryana,5.3,0.29
+Karnal,Haryana,5.0,0.27
+Muzaffarpur,Bihar,4.3,0.23
+Patna Rural,Bihar,3.8,0.21
+Darbhanga,Bihar,3.6,0.20
+Bhagalpur,Bihar,4.1,0.22
+Purnia,Bihar,3.4,0.19
+Gaya,Bihar,4.4,0.24
+Muzaffarnagar,Uttar Pradesh,4.7,0.26
+Bareilly,Uttar Pradesh,6.8,0.37
+Moradabad,Uttar Pradesh,6.4,0.35
+Aligarh,Uttar Pradesh,5.6,0.31
+Gorakhpur,Uttar Pradesh,6.1,0.33
+Kanpur,Uttar Pradesh,14.8,0.81
+Agartala,Tripura,4.2,0.23
+Shillong,Meghalaya,3.9,0.21
+Imphal,Manipur,3.1,0.17
+Aizawl,Mizoram,2.8,0.15
+Kohima,Nagaland,2.2,0.12
+Gangtok,Sikkim,1.9,0.10
+Itanagar,Arunachal Pradesh,1.6,0.09
+Dispur,Assam,3.3,0.18
+Silchar,Assam,3.7,0.20
+Dibrugarh,Assam,3.4,0.19
+Shimla,Himachal Pradesh,3.6,0.20

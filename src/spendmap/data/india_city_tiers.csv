@@ -1,0 +1,254 @@
+city,state,tier
+Mumbai,Maharashtra,Metro
+Delhi,Delhi,Metro
+Bengaluru,Karnataka,Metro
+Hyderabad,Telangana,Metro
+Ahmedabad,Gujarat,Metro
+Chennai,Tamil Nadu,Metro
+Kolkata,West Bengal,Metro
+Surat,Gujarat,T1
+Pune,Maharashtra,T1
+Jaipur,Rajasthan,T1
+Lucknow,Uttar Pradesh,T1
+Kanpur,Uttar Pradesh,T1
+Nagpur,Maharashtra,T1
+Indore,Madhya Pradesh,T1
+Thane,Maharashtra,T1
+Bhopal,Madhya Pradesh,T1
+Visakhapatnam,Andhra Pradesh,T1
+Pimpri-Chinchwad,Maharashtra,T1
+Patna,Bihar,T1
+Vadodara,Gujarat,T1
+Ghaziabad,Uttar Pradesh,T1
+Ludhiana,Punjab,T1
+Agra,Uttar Pradesh,T1
+Nashik,Maharashtra,T1
+Faridabad,Haryana,T1
+Meerut,Uttar Pradesh,T1
+Rajkot,Gujarat,T1
+Kalyan-Dombivali,Maharashtra,T1
+Vasai-Virar,Maharashtra,T1
+Varanasi,Uttar Pradesh,T1
+Srinagar,Jammu and Kashmir,T1
+Aurangabad,Maharashtra,T1
+Dhanbad,Jharkhand,T1
+Amritsar,Punjab,T1
+Navi Mumbai,Maharashtra,T1
+Allahabad,Uttar Pradesh,T1
+Ranchi,Jharkhand,T1
+Howrah,West Bengal,T1
+Coimbatore,Tamil Nadu,T1
+Jabalpur,Madhya Pradesh,T1
+Gwalior,Madhya Pradesh,T1
+Vijayawada,Andhra Pradesh,T1
+Jodhpur,Rajasthan,T1
+Madurai,Tamil Nadu,T1
+Raipur,Chhattisgarh,T1
+Kota,Rajasthan,T1
+Chandigarh,Chandigarh,T1
+Guwahati,Assam,T1
+Solapur,Maharashtra,T1
+Hubli-Dharwad,Karnataka,T1
+Bareilly,Uttar Pradesh,T2
+Moradabad,Uttar Pradesh,T2
+Mysuru,Karnataka,T2
+Gurgaon,Haryana,T2
+Aligarh,Uttar Pradesh,T2
+Jalandhar,Punjab,T2
+Tiruchirappalli,Tamil Nadu,T2
+Bhubaneswar,Odisha,T2
+Salem,Tamil Nadu,T2
+Mira-Bhayandar,Maharashtra,T2
+Warangal,Telangana,T2
+Thiruvananthapuram,Kerala,T2
+Guntur,Andhra Pradesh,T2
+Bhiwandi,Maharashtra,T2
+Saharanpur,Uttar Pradesh,T2
+Gorakhpur,Uttar Pradesh,T2
+Bikaner,Rajasthan,T2
+Amravati,Maharashtra,T2
+Noida,Uttar Pradesh,T2
+Jamshedpur,Jharkhand,T2
+Bhilai Nagar,Chhattisgarh,T2
+Cuttack,Odisha,T2
+Firozabad,Uttar Pradesh,T2
+Kochi,Kerala,T2
+Nellore,Andhra Pradesh,T2
+Bhavnagar,Gujarat,T2
+Dehradun,Uttarakhand,T2
+Durgapur,West Bengal,T2
+Asansol,West Bengal,T2
+Rourkela,Odisha,T2
+Nanded-Waghala,Maharashtra,T2
+Kolhapur,Maharashtra,T2
+Ajmer,Rajasthan,T2
+Akola,Maharashtra,T2
+Gulbarga,Karnataka,T2
+Jamnagar,Gujarat,T2
+Ujjain,Madhya Pradesh,T2
+Loni,Uttar Pradesh,T2
+Siliguri,West Bengal,T2
+Jhansi,Uttar Pradesh,T2
+Mangaluru,Karnataka,T2
+Ulhasnagar,Maharashtra,T2
+Jammu,Jammu and Kashmir,T2
+Sangli-Miraj & Kupwad,Maharashtra,T2
+Belgaum,Karnataka,T2
+Malegaon,Maharashtra,T2
+Gaya,Bihar,T2
+Kozhikode,Kerala,T2
+Patiala,Punjab,T2
+Udaipur,Rajasthan,T2
+Nagpur Rural,Maharashtra,T2
+Tirunelveli,Tamil Nadu,T2
+Maheshtala,West Bengal,T2
+Davanagere,Karnataka,T2
+Kolapur,Maharashtra,T2
+Bokaro Steel City,Jharkhand,T2
+South Dumdum,West Bengal,T2
+Bellary,Karnataka,T2
+Parbhani,Maharashtra,T2
+Muzaffarnagar,Uttar Pradesh,T2
+Agartala,Tripura,T2
+Bhatpara,West Bengal,T2
+Panihati,West Bengal,T2
+Latur,Maharashtra,T2
+Dhule,Maharashtra,T2
+Rohtak,Haryana,T2
+Sagar,Madhya Pradesh,T2
+Korba,Chhattisgarh,T2
+Bhilwara,Rajasthan,T2
+Brahmapur,Odisha,T2
+Muzaffarpur,Bihar,T2
+Ahmednagar,Maharashtra,T2
+Mathura,Uttar Pradesh,T2
+Kollam,Kerala,T2
+Avadi,Tamil Nadu,T2
+Rajpur Sonarpur,West Bengal,T2
+Rajahmundry,Andhra Pradesh,T2
+Kadapa,Andhra Pradesh,T2
+Kamarhati,West Bengal,T2
+Bilaspur,Chhattisgarh,T2
+Shahjahanpur,Uttar Pradesh,T2
+Bijapur,Karnataka,T2
+Rampur,Uttar Pradesh,T2
+Shimoga,Karnataka,T2
+Chandrapur,Maharashtra,T2
+Junagadh,Gujarat,T2
+Thrissur,Kerala,T2
+Alwar,Rajasthan,T2
+Bardhaman,West Bengal,T2
+Kulti,West Bengal,T2
+Nizamabad,Telangana,T2
+Faizabad,Uttar Pradesh,T2
+Tiruppur,Tamil Nadu,T2
+Ujjain,Madhya Pradesh,T2
+Hisar,Haryana,T2
+Rohtak,Haryana,T2
+Bareilly,Uttar Pradesh,T2
+Moradabad,Uttar Pradesh,T2
+Amroha,Uttar Pradesh,T3
+Anand,Gujarat,T3
+Bhagalpur,Bihar,T3
+Barabanki,Uttar Pradesh,T3
+Bihar Sharif,Bihar,T3
+Panipat,Haryana,T3
+Etawah,Uttar Pradesh,T3
+Mirzapur,Uttar Pradesh,T3
+Karnal,Haryana,T3
+Bathinda,Punjab,T3
+Kurnool,Andhra Pradesh,T3
+Kakinada,Andhra Pradesh,T3
+Erode,Tamil Nadu,T3
+Vellore,Tamil Nadu,T3
+Dindigul,Tamil Nadu,T3
+Tirunelveli,Tamil Nadu,T3
+Thanjavur,Tamil Nadu,T3
+Mangaluru,Karnataka,T3
+Belagavi,Karnataka,T3
+Tumkur,Karnataka,T3
+Hassan,Karnataka,T3
+Mysore Rural,Karnataka,T3
+Udupi,Karnataka,T3
+Bidar,Karnataka,T3
+Raichur,Karnataka,T3
+Kolar,Karnataka,T3
+Chikmagalur,Karnataka,T3
+Mandya,Karnataka,T3
+Shimla,Himachal Pradesh,T3
+Mandi,Himachal Pradesh,T3
+Dharamsala,Himachal Pradesh,T3
+Solan,Himachal Pradesh,T3
+Hamirpur,Himachal Pradesh,T3
+Bilaspur HP,Himachal Pradesh,T3
+Nainital,Uttarakhand,T3
+Rishikesh,Uttarakhand,T3
+Haridwar,Uttarakhand,T3
+Rudrapur,Uttarakhand,T3
+Haldwani,Uttarakhand,T3
+Kashipur,Uttarakhand,T3
+Roorkee,Uttarakhand,T3
+Sambalpur,Odisha,T3
+Berhampur,Odisha,T3
+Puri,Odisha,T3
+Balasore,Odisha,T3
+Baripada,Odisha,T3
+Jharsuguda,Odisha,T3
+Angul,Odisha,T3
+Gangtok,Sikkim,T3
+Imphal,Manipur,T3
+Shillong,Meghalaya,T3
+Aizawl,Mizoram,T3
+Kohima,Nagaland,T3
+Itanagar,Arunachal Pradesh,T3
+Dispur,Assam,T3
+Silchar,Assam,T3
+Dibrugarh,Assam,T3
+Jorhat,Assam,T3
+Nagaon,Assam,T3
+Tinsukia,Assam,T3
+Durgapur,West Bengal,T3
+Kalyani,West Bengal,T3
+Naihati,West Bengal,T3
+Haldia,West Bengal,T3
+Krishnanagar,West Bengal,T3
+Medinipur,West Bengal,T3
+Bankura,West Bengal,T3
+Birbhum,West Bengal,T3
+Malda,West Bengal,T3
+Kharagpur,West Bengal,T3
+Purnia,Bihar,T3
+Arrah,Bihar,T3
+Begusarai,Bihar,T3
+Katihar,Bihar,T3
+Siwan,Bihar,T3
+Chapra,Bihar,T3
+Darbhanga,Bihar,T3
+Bhagalpur,Bihar,T3
+Munger,Bihar,T3
+Dehri,Bihar,T3
+Sasaram,Bihar,T3
+Hajipur,Bihar,T3
+Deoghar,Jharkhand,T3
+Hazaribag,Jharkhand,T3
+Giridih,Jharkhand,T3
+Ramgarh,Jharkhand,T3
+Phusro,Jharkhand,T3
+Chirkunda,Jharkhand,T3
+Medak,Telangana,T3
+Khammam,Telangana,T3
+Ramagundam,Telangana,T3
+Karimnagar,Telangana,T3
+Nalgonda,Telangana,T3
+Mahbubnagar,Telangana,T3
+Adilabad,Telangana,T3
+Anantapur,Andhra Pradesh,T3
+Eluru,Andhra Pradesh,T3
+Ongole,Andhra Pradesh,T3
+Proddatur,Andhra Pradesh,T3
+Chittoor,Andhra Pradesh,T3
+Vizianagaram,Andhra Pradesh,T3
+Srikakulam,Andhra Pradesh,T3
+Tirupati,Andhra Pradesh,T3
+Kolkata Rural,West Bengal,T3
+Lucknow Rural,Uttar Pradesh,T3
