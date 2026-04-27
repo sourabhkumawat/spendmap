@@ -35,7 +35,7 @@ class TestQuickCommerceTransform:
     def test_roas_derived_correctly(self):
         result = transform(FIXTURES / "sample_qcomm_ads.csv")
         bengaluru = result[result["city"] == "Bengaluru"].iloc[0]
-        expected_roas = (
+        (
             bengaluru["revenue"]
             if "revenue" in result.columns
             else (
@@ -79,7 +79,8 @@ class TestQuickCommerceTransform:
                 "DATE": ["2025-01-01"],
             }
         )
-        import tempfile, os
+        import tempfile
+        import os
 
         with tempfile.NamedTemporaryFile(suffix=".csv", delete=False, mode="w") as f:
             df.to_csv(f, index=False)
@@ -102,7 +103,8 @@ class TestQuickCommerceTransform:
                 "DATE": ["2025-01-01"],
             }
         )
-        import tempfile, os
+        import tempfile
+        import os
 
         with tempfile.NamedTemporaryFile(suffix=".csv", delete=False, mode="w") as f:
             df.to_csv(f, index=False)
@@ -123,7 +125,8 @@ class TestQuickCommerceTransform:
                 # ORDERS and CLICKS missing
             }
         )
-        import tempfile, os
+        import tempfile
+        import os
 
         with tempfile.NamedTemporaryFile(suffix=".csv", delete=False, mode="w") as f:
             df.to_csv(f, index=False)

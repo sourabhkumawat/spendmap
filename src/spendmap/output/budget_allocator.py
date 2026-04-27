@@ -9,7 +9,7 @@ allocation is not supported — flagged in CLI output.
 
 from __future__ import annotations
 
-from spendmap.scoring.city_scorer import CityResult, ScoringResult
+from spendmap.scoring.city_scorer import ScoringResult
 
 
 def allocate(result: ScoringResult, total_budget: float | None = None) -> ScoringResult:
