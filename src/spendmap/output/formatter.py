@@ -12,7 +12,7 @@ from rich.table import Table
 from rich import box
 from rich.text import Text
 
-from spendmap.scoring.city_scorer import CityResult, ScoringResult
+from spendmap.scoring.city_scorer import ScoringResult
 
 OutputFormat = Literal["table", "csv", "json"]
 

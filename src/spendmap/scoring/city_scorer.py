@@ -16,7 +16,7 @@ from typing import Any, Literal
 
 import pandas as pd
 
-from spendmap.scoring.tier_weights import get_multiplier, get_tier
+from spendmap.scoring.tier_weights import get_tier
 from spendmap.scoring.benchmarks import warn_if_implausible
 
 # Default signal weights — must sum to 1.0. Override via config.yaml.

@@ -6,7 +6,6 @@ API credentials are not used until connectors are added in v1.1.
 
 from __future__ import annotations
 
-import os
 from pathlib import Path
 from typing import Any
 
