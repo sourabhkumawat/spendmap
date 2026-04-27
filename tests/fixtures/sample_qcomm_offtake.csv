@@ -1,0 +1,51 @@
+CITY_NAME,DATE,ITEM_ID,PRODUCT_VARIANT_ID,SKU_NAME,TOTAL_MRP_INR,QUANTITY_FULFILLED,GC_ETL_CREATED_AT
+Mumbai,2025-06-01,item-001,item-001,Product A Variant 1 200ml,499,3,2025-06-02 01:00:00.000
+Bengaluru,2025-06-01,item-001,item-001,Product A Variant 1 200ml,499,4,2025-06-02 01:00:00.000
+Delhi,2025-06-01,item-001,item-001,Product A Variant 1 200ml,499,2,2025-06-02 01:00:00.000
+Hyderabad,2025-06-01,item-001,item-001,Product A Variant 1 200ml,499,2,2025-06-02 01:00:00.000
+Pune,2025-06-01,item-002,item-002,Product B Variant 1 100ml,699,3,2025-06-02 01:00:00.000
+Chennai,2025-06-01,item-002,item-002,Product B Variant 1 100ml,699,2,2025-06-02 01:00:00.000
+Gurugram,2025-06-01,item-003,item-003,Product C Variant 1 30 count,549,5,2025-06-02 01:00:00.000
+Mumbai,2025-06-01,item-003,item-003,Product C Variant 1 30 count,549,8,2025-06-02 01:00:00.000
+Bengaluru,2025-06-01,item-003,item-003,Product C Variant 1 30 count,549,11,2025-06-02 01:00:00.000
+Delhi,2025-06-01,item-003,item-003,Product C Variant 1 30 count,549,6,2025-06-02 01:00:00.000
+Kolkata,2025-06-01,item-002,item-002,Product B Variant 1 100ml,699,1,2025-06-02 01:00:00.000
+Noida,2025-06-01,item-004,item-004,Product D Variant 2 250g,399,2,2025-06-02 01:00:00.000
+Ahmedabad,2025-06-01,item-004,item-004,Product D Variant 2 250g,399,1,2025-06-02 01:00:00.000
+Jaipur,2025-06-01,item-001,item-001,Product A Variant 1 200ml,499,1,2025-06-02 01:00:00.000
+Lucknow,2025-06-01,item-005,item-005,Product E Variant 1 60 count,799,2,2025-06-02 01:00:00.000
+Hyderabad,2025-06-01,item-005,item-005,Product E Variant 1 60 count,799,3,2025-06-02 01:00:00.000
+Bengaluru,2025-06-01,item-005,item-005,Product E Variant 1 60 count,799,5,2025-06-02 01:00:00.000
+Mumbai,2025-06-01,item-005,item-005,Product E Variant 1 60 count,799,7,2025-06-02 01:00:00.000
+Pune,2025-06-01,item-003,item-003,Product C Variant 1 30 count,549,4,2025-06-02 01:00:00.000
+Surat,2025-06-01,item-001,item-001,Product A Variant 1 200ml,499,1,2025-06-02 01:00:00.000
+Nagpur,2025-06-01,item-004,item-004,Product D Variant 2 250g,399,2,2025-06-02 01:00:00.000
+Nashik,2025-06-01,item-002,item-002,Product B Variant 1 100ml,699,1,2025-06-02 01:00:00.000
+Kochi,2025-06-01,item-003,item-003,Product C Variant 1 30 count,549,2,2025-06-02 01:00:00.000
+Ghaziabad,2025-06-01,item-005,item-005,Product E Variant 1 60 count,799,2,2025-06-02 01:00:00.000
+Mumbai,2025-06-02,item-001,item-001,Product A Variant 1 200ml,499,4,2025-06-03 01:00:00.000
+Bengaluru,2025-06-02,item-001,item-001,Product A Variant 1 200ml,499,5,2025-06-03 01:00:00.000
+Delhi,2025-06-02,item-001,item-001,Product A Variant 1 200ml,499,3,2025-06-03 01:00:00.000
+Hyderabad,2025-06-02,item-002,item-002,Product B Variant 1 100ml,699,3,2025-06-03 01:00:00.000
+Pune,2025-06-02,item-002,item-002,Product B Variant 1 100ml,699,2,2025-06-03 01:00:00.000
+Chennai,2025-06-02,item-003,item-003,Product C Variant 1 30 count,549,3,2025-06-03 01:00:00.000
+Gurugram,2025-06-02,item-003,item-003,Product C Variant 1 30 count,549,4,2025-06-03 01:00:00.000
+Bengaluru,2025-06-02,item-003,item-003,Product C Variant 1 30 count,549,12,2025-06-03 01:00:00.000
+Mumbai,2025-06-02,item-003,item-003,Product C Variant 1 30 count,549,9,2025-06-03 01:00:00.000
+Noida,2025-06-02,item-004,item-004,Product D Variant 2 250g,399,3,2025-06-03 01:00:00.000
+Ahmedabad,2025-06-02,item-005,item-005,Product E Variant 1 60 count,799,2,2025-06-03 01:00:00.000
+Kolkata,2025-06-02,item-001,item-001,Product A Variant 1 200ml,499,2,2025-06-03 01:00:00.000
+Jaipur,2025-06-02,item-004,item-004,Product D Variant 2 250g,399,2,2025-06-03 01:00:00.000
+Lucknow,2025-06-02,item-003,item-003,Product C Variant 1 30 count,549,2,2025-06-03 01:00:00.000
+Surat,2025-06-02,item-002,item-002,Product B Variant 1 100ml,699,2,2025-06-03 01:00:00.000
+Nagpur,2025-06-02,item-005,item-005,Product E Variant 1 60 count,799,3,2025-06-03 01:00:00.000
+Hyderabad,2025-06-02,item-005,item-005,Product E Variant 1 60 count,799,4,2025-06-03 01:00:00.000
+Bengaluru,2025-06-02,item-005,item-005,Product E Variant 1 60 count,799,6,2025-06-03 01:00:00.000
+Mumbai,2025-06-02,item-005,item-005,Product E Variant 1 60 count,799,8,2025-06-03 01:00:00.000
+Kochi,2025-06-02,item-002,item-002,Product B Variant 1 100ml,699,2,2025-06-03 01:00:00.000
+Ghaziabad,2025-06-02,item-001,item-001,Product A Variant 1 200ml,499,2,2025-06-03 01:00:00.000
+Nashik,2025-06-02,item-004,item-004,Product D Variant 2 250g,399,2,2025-06-03 01:00:00.000
+Delhi,2025-06-02,item-005,item-005,Product E Variant 1 60 count,799,5,2025-06-03 01:00:00.000
+Chennai,2025-06-02,item-005,item-005,Product E Variant 1 60 count,799,4,2025-06-03 01:00:00.000
+Pune,2025-06-02,item-005,item-005,Product E Variant 1 60 count,799,3,2025-06-03 01:00:00.000
+Gurugram,2025-06-02,item-005,item-005,Product E Variant 1 60 count,799,2,2025-06-03 01:00:00.000
